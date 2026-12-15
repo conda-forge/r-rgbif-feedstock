@@ -3,7 +3,7 @@
 
 package:
   name: r-rgbif
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5c367354b7ec1297972280a58cdd822b4508ba7c8babb5a7b43f1f5b50a2a959
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
